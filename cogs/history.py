@@ -109,7 +109,7 @@ class PlayerStatsView(discord.ui.View):
         )
 
         embed.add_field(
-            name="`General:`",
+            name="`General`",
             value="\n".join([f"- **Games played:** {self.general_stats[2]}", 
                                 f"- **Avg placement:** {(self.general_stats[3] if self.general_stats[3] is not None else 'N/A')}", 
                                 f"- **Ranking:** {(self.general_stats[4] if self.general_stats[4] is not None else 'N/A')}"]),
